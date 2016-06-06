@@ -1,1 +1,1 @@
-Welcome to the webpack-cluster wiki!
+Welcome to the `webpack-cluster` wiki!
