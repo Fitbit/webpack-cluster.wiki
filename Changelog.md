@@ -16,5 +16,5 @@ webpack.run(['./src/**/webpack.config.js']).then((err, stats) => {});
 ```
 webpack-cluster --config **/webpack.1.config.js --config **/webpack.2.config.js
 ```
-- Added nifty progress
+- Added nifty `progress`
 - Added `maxWorkers` to set number of concurrent workers
